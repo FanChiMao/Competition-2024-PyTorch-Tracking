@@ -19,25 +19,12 @@ manually search through surveillance recordings to track the paths and trajector
 or pedestrians. 
 
 
-<a href="https://drive.google.com/file/d/1QTJYdmQ3_8ppwGKZ8fVVssbLCv1NZZKb/view?usp=sharing" target="_blank">
-  <img src="https://img.shields.io/badge/Supplementary-Report_EN-yellow" alt="Report-en">
-</a>
-
-<a href="https://drive.google.com/file/d/1Lzh9F76LVzpfDlPsITBbl5rvRX9_pFtB/view?usp=sharing" target="_blank">
-  <img src="https://img.shields.io/badge/Supplementary-Report_CH-yellow" alt="Report-ch">
-</a>
-
-<a href="https://colab.research.google.com/drive/1c9WrlZB4_OPnpzf22jhei6grAo9_VLoe?usp=sharing" target="_blank">
-  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-</a>
-
-<a href="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FFanChiMao%2FCompetition-2024-PyTorch-Tracking&label=visitors&countColor=%232ccce4&style=plastic" target="_blank">
-  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FFanChiMao%2FCompetition-2024-PyTorch-Tracking&label=visitors&countColor=%232ccce4&style=plastic" alt="Visitors">
-</a>
-
-<a href="https://img.shields.io/github/downloads/FanChiMao/Competition-2024-PyTorch-Tracking/total" target="_blank">
-  <img src="https://img.shields.io/github/downloads/FanChiMao/Competition-2024-PyTorch-Tracking/total" alt="Download">
-</a>
+[![Report-en](https://img.shields.io/badge/Supplementary-Report_EN-yellow)](https://drive.google.com/file/d/1QTJYdmQ3_8ppwGKZ8fVVssbLCv1NZZKb/view?usp=sharing)
+[![Report-ch](https://img.shields.io/badge/Supplementary-Report_CH-yellow)](https://drive.google.com/file/d/1Lzh9F76LVzpfDlPsITBbl5rvRX9_pFtB/view?usp=sharing)
+[![Live Demo](https://52hzfan.com/badges/ailab.svg)](https://52hzfan.com/ailab)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1c9WrlZB4_OPnpzf22jhei6grAo9_VLoe?usp=sharing)
+![Download](https://img.shields.io/github/downloads/FanChiMao/Competition-2024-PyTorch-Tracking/total)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FFanChiMao%2FCompetition-2024-PyTorch-Tracking&label=visitors&countColor=%232ccce4&style=plastic)  
 
 
 
